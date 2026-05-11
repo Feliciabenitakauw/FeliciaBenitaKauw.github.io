@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Felicia Benita Kauw</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ════════ NAVBAR ════════ -->
+  <nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container">
+      <a class="navbar-brand-custom" href="index.html">Felicia Benita Kauw<span>.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav gap-lg-1 py-3 py-lg-0">
+          <li class="nav-item"><a class="nav-link-custom" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link-custom active" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link-custom" href="cv.html">CV</a></li>
+          <li class="nav-item"><a class="nav-link-custom" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ════════ PAGE HEADER ════════ -->
+  <section class="page-hero" style="background: var(--blush);">
+    <div class="container">
+      <div class="row justify-content-center text-center">
+        <div class="col-lg-7 animate-fade-up">
+          <p class="section-eyebrow mb-3">✦ About Me</p>
+          <h1 style="font-family:var(--font-display); font-size:clamp(2.2rem,5vw,3.4rem); font-weight:700; margin-bottom:18px;">
+            Mengenal <em style="color:var(--pink-500);">lebih dekat</em>
+          </h1>
+          <p style="font-size:0.97rem; color:var(--text-500); max-width:500px; margin:0 auto; line-height:1.8;">
+            Halo! Saya <b>Felicia Benita Kauw</b>, mahasiswa Sistem Informasi
+            yang memiliki minat besar di bidang teknologi dan desain website.
+            Saya senang membuat tampilan web yang modern, responsif, dan menarik.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ INTRO SECTION ════════ -->
+  <section class="py-5">
+    <div class="container py-4">
+      <div class="row align-items-center g-5">
+
+        <!-- Photo -->
+        <div class="col-lg-5 reveal">
+          <div class="about-photo-wrap">
+            <div class="about-photo-bg-shape"></div>
+
+            <!--
+              CARA PAKAI FOTO:
+              1. Simpan foto Anda (foto-about.jpg) di folder yang sama
+              2. Hapus div about-photo-mock di bawah
+              3. Uncomment tag img berikut:
+
+              <img src="foto-about.jpg" alt="Nama Anda" class="about-photo-img">
+            -->
+            <div class="about-photo-mock">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+              </svg>
+            <img src="img/foto_pribadi.jpeg" alt="Felicia Benita Kauw" class="about-photo-img">  
+            
+
+            <!-- Badge -->
+            <div class="about-badge">
+              <div class="about-badge-number">2025</div>
+              <div class="about-badge-text">Angkatan</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Text -->
+        <div class="col-lg-7 about-body reveal reveal-delay-2">
+          <p class="section-eyebrow mb-2">Hai, perkenalkan!</p>
+          <h2 style="color:var(--text-900); margin-bottom:24px;">
+            Saya adalah seorang Mahasiswa<br>
+            <em style="color:var(--pink-500);">pemimpi yang realistis</em>
+          </h2>
+
+          <p>
+            Halo! Nama saya <strong>Felicia Benita Kauw</strong>, mahasiswa aktif di 
+            <strong>Universitas Ma Chung</strong>, jurusan <strong>Sistem Informasi</strong>. 
+            Saya percaya bahwa belajar adalah perjalanan seumur hidup yang penuh kejutan menyenangkan.
+          </p>
+          <p>
+            Keingintahuan yang tak pernah padam menjadi motor penggerak saya setiap harinya. 
+            Saya suka memecahkan masalah, menciptakan sesuatu dari nol, dan berkolaborasi dengan 
+            orang-orang berbakat. Bagi saya, setiap tantangan adalah kesempatan untuk berkembang.
+          </p>
+          <p>
+            Di luar aktivitas akademis, saya aktif dalam organisasi dan komunitas kampus. 
+            Saya juga gemar membaca, mengeksplorasi tempat-tempat baru, dan sesekali mencoba 
+            hal-hal yang belum pernah saya lakukan sebelumnya.
+          </p>
+
+          <!-- Interest tags -->
+          <div class="d-flex flex-wrap gap-2 mt-4 mb-4">
+            <span class="tag-pill">📚 Membaca</span>
+            <span class="tag-pill">💻 Coding</span>
+            <span class="tag-pill">🎨 Desain</span>
+            <span class="tag-pill">☕ Teh</span>
+            <span class="tag-pill">🌱 Belajar</span>
+            <span class="tag-pill">✈️ Traveling</span>
+            <span class="tag-pill">🎵 Musik</span>
+            <span class="tag-pill">📷 Fotografi</span>
+          </div>
+
+          <div class="d-flex flex-wrap gap-3">
+            <a href="contact.html" class="btn-rose d-inline-flex align-items-center gap-2">
+              <i class="bi bi-chat-heart"></i> Mari Ngobrol
+            </a>
+            <a href="cv.html" class="btn-outline-rose d-inline-flex align-items-center gap-2">
+              Lihat CV <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ VALUES ════════ -->
+  <section class="py-5" style="background:var(--blush);">
+    <div class="container py-4">
+      <div class="row justify-content-center text-center mb-5 reveal">
+        <div class="col-lg-6">
+          <p class="section-eyebrow mb-2">✦ Prinsip Saya</p>
+          <h2 style="font-family:var(--font-display); font-size:clamp(1.8rem,3vw,2.4rem); font-weight:600;">
+            Nilai-Nilai yang Saya <em style="color:var(--pink-500);">Pegang</em>
+          </h2>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4 reveal">
+          <div class="value-card h-100">
+            <div class="value-icon-wrap">🎯</div>
+            <h3>Fokus & Dedikasi</h3>
+            <p>Konsistensi mengalahkan motivasi sesaat. Setiap tujuan besar dimulai dari langkah-langkah kecil yang dilakukan setiap harinya tanpa henti.</p>
+          </div>
+        </div>
+        <div class="col-md-4 reveal reveal-delay-1">
+          <div class="value-card h-100">
+            <div class="value-icon-wrap">🤝</div>
+            <h3>Kolaborasi Tulus</h3>
+            <p>Hasil terbaik lahir dari kerjasama yang tulus. Saya menghargai setiap perspektif berbeda dan percaya kita bisa mencapai lebih banyak bersama.</p>
+          </div>
+        </div>
+        <div class="col-md-4 reveal reveal-delay-2">
+          <div class="value-card h-100">
+            <div class="value-icon-wrap">🌱</div>
+            <h3>Pertumbuhan Terus</h3>
+            <p>Growth mindset adalah fondasi hidup saya. Kegagalan bukan akhir, melainkan umpan balik berharga untuk menjadi versi terbaik diri sendiri.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ EDUCATION + ACHIEVEMENTS ════════ -->
+  <section class="py-5">
+    <div class="container py-4">
+      <div class="row g-5">
+
+        <!-- Education Timeline -->
+        <div class="col-lg-6 reveal">
+          <p class="section-eyebrow mb-2">✦ Perjalanan Belajar</p>
+          <h2 style="font-family:var(--font-display); font-size:1.8rem; font-weight:600; margin-bottom:32px;">
+            Pendidikan saya <em style="color:var(--pink-500);">Saat Ini</em>
+          </h2>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">2025 — Sekarang</div>
+              <div class="timeline-title">Universitas Ma Chung</div>
+              <p class="timeline-sub">S1 Sistem Informasi — Malang, Indonesia</p>
+            </div>
+
+
+  <!-- ════════ FOOTER ════════ -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+        <div class="footer-logo">Felicia Benita Kauw</div>
+        <div>
+          <a href="index.html" class="footer-nav-link">Home</a>
+          <a href="about.html" class="footer-nav-link">About</a>
+          <a href="cv.html" class="footer-nav-link">CV</a>
+          <a href="contact.html" class="footer-nav-link">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom text-center">
+        <p class="mb-0">© 2026 Felicia Benita Kauw<span style="color:var(--pink-300);">❤️</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    /* Navbar scroll shadow */
+    const navbar = document.querySelector('.navbar-custom');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 30));
+
+    /* Scroll reveal */
+    const revealEls = document.querySelectorAll('.reveal');
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+    }, { threshold: 0.1 });
+    revealEls.forEach(el => obs.observe(el));
+  </script>
+</body>
+</html>
